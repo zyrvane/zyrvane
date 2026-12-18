@@ -1,7 +1,9 @@
-# Привет, я zyrvane 👋
+# zyrvane
 
-Разработчик: веб, Android и десктоп. Магистрант, Computer Science.
+Full-stack-, Android- и desktop-разработчик.
 
-- **Исследования:** автоматизация анимации персонажей в After Effects, эргономика интерфейсов
-- **Также:** графический дизайн, видеомонтаж, 2D-анимация
-- **Проект:** [PrintShare](https://github.com/zyrvane/PrintShare) — общий доступ к принтеру по локальной сети
+**Стек:** Kotlin · Rust · JavaScript · Swift · Electron · Tauri
+
+**Проект:** [PrintShare](https://github.com/zyrvane/PrintShare) — общий доступ к принтеру по локальной сети
+
+**Исследования:** автоматизация анимации персонажей, эргономика интерфейсов
