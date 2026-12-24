@@ -30,7 +30,7 @@
 ## Проекты
 
 - [Aurel](https://zyrvane.github.io/Aurel/) — музыкальный плеер для Windows, Android, iPhone, Samsung TV, Android TV и автомагнитол
-- [DualSense Control Center](https://github.com/zyrvane/DualSense-Control-Center) — настройка, диагностика и калибровка контроллеров DualSense для Windows
+- **DualSense Control Center** — настройка, диагностика и калибровка контроллеров DualSense для Windows
 - [PrintShare](https://github.com/zyrvane/PrintShare) — общий доступ к принтеру по локальной сети
 
 **Все проекты:** [zyrvane.github.io](https://zyrvane.github.io/)
