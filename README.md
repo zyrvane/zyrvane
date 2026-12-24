@@ -13,7 +13,7 @@
 
 | Платформа | Язык и инструменты |
 |---|---|
-| Windows | Rust (Tauri), JavaScript (Electron) |
+| Windows | Rust (Tauri), C# (.NET), JavaScript (Electron) |
 | Android, Android TV, автомагнитолы | Kotlin (Jetpack Compose) |
 | iPhone и iPad | Swift (SwiftUI) |
 | Samsung TV | JavaScript (Tizen) |
@@ -30,6 +30,9 @@
 ## Проекты
 
 - [Aurel](https://zyrvane.github.io/Aurel/) — музыкальный плеер для Windows, Android, iPhone, Samsung TV, Android TV и автомагнитол
+- [DualSense Control Center](https://github.com/zyrvane/DualSense-Control-Center) — настройка, диагностика и калибровка контроллеров DualSense для Windows
 - [PrintShare](https://github.com/zyrvane/PrintShare) — общий доступ к принтеру по локальной сети
+
+**Все проекты:** [zyrvane.github.io](https://zyrvane.github.io/)
 
 **Исследования:** автоматизация анимации персонажей в After Effects, эргономика интерфейсов
